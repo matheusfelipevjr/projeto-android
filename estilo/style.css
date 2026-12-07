@@ -1,0 +1,149 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+@font-face{
+    font-family: 'Android';
+    src: url('../fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+
+}
+:root{
+    --cor01: #0B6127;
+    --cor02: #0F8A37;
+    --cor03: #14B348;
+    --cor04: #18DB58;
+    --cor05: #5dc27f;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color:rgb(230, 197, 156);
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+h1{
+    color: rgb(213, 230, 192);
+    font-family: "Merriweather Sans", sans-serif;
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+
+header{
+    background-image: linear-gradient(to bottom, var(--cor05), var(--cor01)  );
+    min-height: 200px;
+    text-align: center;
+}
+
+header > p{
+    color: rgb(213, 230, 192);
+    font-size: larger;
+}
+
+nav{
+    background-color: var(--cor01);
+}
+
+a{
+    color: var(--cor03);
+    padding-left: 10px;
+    padding-right: 10px;
+    text-decoration: none;
+    font-size: larger;
+}
+
+a:hover{
+    background-color: var(--cor04);
+    color: var(--cor01);
+    transition: 0.3s;
+}
+
+.emexplo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+main{
+    padding: 30px;
+    margin: auto;
+    max-width: 1000px;
+    min-width: 300px;
+    background-color: rgb(213, 230, 192);
+}
+
+main h1{
+    color: var(--cor01);
+    font-family: 'Android';
+}
+
+main p{
+    margin: 15px 0px;
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 1em;
+}
+
+main img{
+    width: 100%;
+}
+
+main h2{
+    font-family: 'Android';
+    color: var(--cor02);
+    background-image: linear-gradient(to right, var(--cor05), transparent);
+    padding-left: 15px;
+}
+
+ .video{
+    background-color: var(--cor02);
+    margin: 0px -20px 30px -20px;
+    padding: 20px;
+    padding-bottom: 57.29%;
+    position: relative;
+}
+
+.video > iframe{
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+}
+
+aside{
+    margin-top: 20px;
+    border-radius: 5px;
+    background-color: var(--cor02);
+}
+ 
+aside h3{
+    background-color: var(--cor01);
+    color: white;
+    margin: -10px 0px;
+    padding-left: 15px;
+    border-radius: 5px;
+}
+
+aside > ul{
+    list-style-position: inside;
+    columns: 2;
+    padding: 2px;
+}
+
+
+li:hover{
+    color: white;
+    transition: 0.3s;
+}
+
+footer{
+    background-color: var(--cor01);
+}
+footer > p{
+    color: rgb(213, 230, 192);
+    text-align: center;
+}
+
+
